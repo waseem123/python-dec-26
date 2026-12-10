@@ -1,0 +1,8 @@
+Guido Van Rossum - 1994
+Monty Python
+
+-------------------
+Python is Simple, Interpreted, Dynamic and Object oriented Programming Lanugage.
+
+ x = "waseem"
+ x = 2.5

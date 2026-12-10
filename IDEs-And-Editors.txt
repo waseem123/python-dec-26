@@ -1,0 +1,13 @@
+1. Code Editor (notepad, EditPlus, Visual Studio Code)
+2. IDE (Integrated Development Environment)
+	- Turbo C
+	- Pycharm
+	- Android Studio
+	- IntelliJ idea
+	- Netbeans
+	- Visual Studio
+
+WHat to use for python
+- VS Code (50%)
+- Pycharm (My Fav) (50%)
+- Jupyter Notebooks (After Python libraries)
