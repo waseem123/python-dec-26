@@ -29,6 +29,9 @@ logical or numeric operations
     - Not Equal !=
     
 4. Logical Operators
+    - AND (and)
+    - OR (or)
+    - NOT (not)
 5. Bitwise Operators
 6. Shift Operators
 7. Identity Operators
