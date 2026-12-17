@@ -32,7 +32,17 @@ logical or numeric operations
     - AND (and) &&
     - OR (or) ||
     - NOT (not) !
+
 5. Bitwise Operators
+    - &
+    - |
 6. Shift Operators
+
 7. Identity Operators
+    - is
+    - is not
 8. Membership Operators
+    - in
+    - not in
+
+
