@@ -37,7 +37,8 @@ logical or numeric operations
     - &
     - |
 6. Shift Operators
-
+    - Left Shift (<<)
+    - Right Shift (>>)
 7. Identity Operators
     - is
     - is not
