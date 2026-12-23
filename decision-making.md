@@ -9,3 +9,21 @@ Decision making / Control Flow
     i. match statement
 
 _____________________________________
+
+if CONDITION:
+    statement 1
+    statement 2
+    ...
+    statement N
+_____________________________________
+
+if CONDITION:
+    statement 1
+    statement 2
+    ...
+    statement N
+else:
+    statement 1
+    statement 2
+    ...
+    statement N
