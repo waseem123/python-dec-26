@@ -2,7 +2,7 @@ Decision making / Control Flow
 - Condition Based decision making
     i. if statements
     ii. if-else statements
-    iii. if-elif-else statements
+    iii. if-elif-else statements (Ladder)
     iv. nested conditions
 
 - Choice Based decision Making
@@ -22,6 +22,42 @@ if CONDITION:
     statement 2
     ...
     statement N
+else:
+    statement 1
+    statement 2
+    ...
+    statement N
+_____________________________________
+
+if CONDITION:
+    statement 1
+    statement 2
+    ...
+    statement N
+elif CONDITION:
+    statement 1
+    statement 2
+    ...
+    statement N
+elif...N
+else:
+    statement 1
+    statement 2
+    ...
+    statement N
+_____________________________________
+
+if CONDITION:
+    if CONDITION:
+        statement 1
+        statement 2
+        ...
+        statement N
+    else:
+        statement 1
+        statement 2
+        ...
+        statement N
 else:
     statement 1
     statement 2
