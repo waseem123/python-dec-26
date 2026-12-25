@@ -63,3 +63,30 @@ else:
     statement 2
     ...
     statement N
+_____________________________________
+
+
+match CHOICE:
+    case 1:
+        statement 1
+        statement 2
+        ...
+        statement N
+    
+    case 2:
+        statement 1
+        statement 2
+        ...
+        statement N
+    ...
+    case N:
+        statement 1
+        statement 2
+        ...
+        statement N
+    
+    case _:
+        statement 1
+        statement 2
+        ...
+        statement N
