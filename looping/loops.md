@@ -5,3 +5,4 @@ Categories of loops -
         a. while loop
         b. for loop
     2. Exit Controlled Loop
+        NOT PRESENT IN PYTHON
